@@ -2,7 +2,7 @@ from pathlib import Path
 import logging
 from docx import Document
 from openpyxl import load_workbook
-from backend.pdf_utils import read_pdf
+from backend.utils.pdf_utils import read_pdf
 
 logger = logging.getLogger(__name__)
 SUPPORTED_SUFFIXES = {".pdf", ".docx", ".xlsx", ".txt"}

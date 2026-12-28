@@ -68,8 +68,12 @@ flowchart LR
 ```text
 backend/
   main.py                 HTTP 路由、上传和问答
-  file_utils.py           文档解析入口
-  pdf_utils.py            PDF 文本解析
+  prompts/
+    templates.py          提示词模板
+  utils/
+    api_errors.py         接口公共异常处理
+    file_utils.py         文档解析入口
+    pdf_utils.py          PDF 文本解析
   text_splitter.py        文本切分
   vector_store.py         Embedding、Chroma、去重和检索
 frontend-web/
